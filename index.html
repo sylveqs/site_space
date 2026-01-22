@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тайны темной материи: Вебинар от Галактик Лаб</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Навигационное меню -->
+<nav class="navbar">
+    <div class="container navbar-container">
+        <div class="navbar-logo">
+            <img src="img/logo.png" 
+             alt="Логотип Галактик Лаб" 
+             class="custom-icon"
+            <span>Галактик Лаб</span>
+        </div>
+        
+        <!-- Кнопка для мобильного меню -->
+        <button class="navbar-toggle" id="navbarToggle">
+            <i class="fas fa-bars"></i>
+        </button>
+        
+        <!-- Навигационные ссылки -->
+        <ul class="navbar-menu" id="navbarMenu">
+            <li><a href="">Главная</a></li>
+            <li><a href="#home">О вебинаре</a></li>
+            <li><a href="#speaker">О компании</a></li>
+            <li><a href="#" class="nav-btn">Войти</a></li>
+        </ul>
+    </div>
+</nav>
+   <!-- Header Section -->
+<header>
+    
+    <div class="header-content container">
+        <h1>Тайны темной материи</h1>
+        <p class="subtitle">Как невидимое управляет Вселенной? Присоединяйтесь к научному вебинару, где мы на один шаг приблизимся к разгадке этой великой тайны</p>
+        
+        <div class="countdown" id="countdown">
+            <div class="countdown-item">
+                <span class="countdown-value" id="days">00</span>
+                <span class="countdown-label">Дней</span>
+            </div>
+            <div class="countdown-item">
+                <span class="countdown-value" id="hours">00</span>
+                <span class="countdown-label">Часов</span>
+            </div>
+            <div class="countdown-item">
+                <span class="countdown-value" id="minutes">00</span>
+                <span class="countdown-label">Минут</span>
+            </div>
+            <div class="countdown-item">
+                <span class="countdown-value" id="seconds">00</span>
+                <span class="countdown-label">Секунд</span>
+            </div>
+        </div>
+        
+        <div class="date-time">
+            <i class="far fa-calendar-alt"></i> 1 мая 2026 года, 19:00 по московскому времени
+        </div>
+        
+        <a href="#registration" class="btn" style="margin-top: 30px; width: auto; padding-left: 40px; padding-right: 40px;">
+            Зарегистрироваться бесплатно
+        </a>
+    </div>
+    
+    <!-- Фоновое изображение с вашим путем -->
+    <div class="header-background">
+        <img src="img/pic1.png" 
+             alt="Космический фон: галактика и звезды" 
+             class="header-bg-image"
+             onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1502134249126-9f3755a50d78?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80';">
+        <div class="header-overlay"></div>
+    </div>
+</header>
+    
+    <!-- About Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">О вебинаре</h2>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Вселенная полна загадок, и одна из самых интригующих — темная материя. Мы не можем ее увидеть или потрогать, но именно она дирижирует движением галактик и формирует космическую паутину мироздания.</p>
+                    <p>Этот вебинар для вас, если:</p>
+                    <ul class="program-list">
+                        <li><i class="fas fa-check"></i> Вы любите космос и хотите понять, как устроена Вселенная</li>
+                        <li><i class="fas fa-check"></i> Вам интересны передовые научные исследования и технологии</li>
+                        <li><i class="fas fa-check"></i> Вы студент, педагог или просто пытливый ум, ищущий достоверные знания</li>
+                    </ul>
+                    <p><strong>Формат:</strong> Онлайн-трансляция. После регистрации вы получите уникальную ссылку для входа. Запись вебинара будет доступна всем зарегистрированным участникам.</p>
+                </div>
+                
+                <div class="program-list">
+                    <h3>Программа вебинара:</h3>
+                    <ul class="program-list">
+                        <li><i class="fas fa-rocket"></i> <strong>Просто о сложном:</strong> Что такое темная материя и почему ученые уверены в ее существовании?</li>
+                        <li><i class="fas fa-search"></i> <strong>Охота за невидимкой:</strong> Какие уникальные технологии и эксперименты помогают ее искать?</li>
+                        <li><i class="fas fa-project-diagram"></i> <strong>Космический каркас:</strong> Как темная материя формирует структуру нашей Вселенной?</li>
+                        <li><i class="fas fa-telescope"></i> <strong>Взгляд в будущее:</strong> Какие новые телескопы и миссии изменят наши представления?</li>
+                        <li><i class="fas fa-comments"></i> <strong>Сессия вопросов и ответов:</strong> Живое общение с экспертом</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Speaker Section -->
+    <section class="section" style="background-color: #f9faff;">
+        <div class="container">
+            <h2 class="section-title">Наш спикер</h2>
+            
+            <div class="speaker-card">
+                <div class="speaker-photo">
+                    <i class="fas fa-user-astronaut"></i>
+                </div>
+                <h3 class="speaker-name">Анна Соколова</h3>
+                <div class="speaker-title">Доктор физико-математических наук</div>
+                <p>Ведущий научный сотрудник Института космических исследований РАН, участник международных коллабораций. Автор более 50 научных работ по астрофизике и космологии. Известный популяризатор науки, лауреат премии "Просветитель".</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Registration Section -->
+    <section class="section registration-section" id="registration">
+        <div class="container">
+            <h2 class="section-title">Регистрация на вебинар</h2>
+            
+            <div class="registration-form" id="registrationForm">
+                <form id="webinarForm">
+                    <div class="form-group">
+                        <label for="name">ФИО *</label>
+                        <input type="text" id="name" class="form-control" placeholder="Иванов Иван Иванович" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" class="form-control" placeholder="example@mail.ru" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="profession">Род деятельности</label>
+                        <select id="profession" class="form-control">
+                            <option value="">Выберите вариант</option>
+                            <option value="student">Студент</option>
+                            <option value="teacher">Преподаватель/Учитель</option>
+                            <option value="scientist">Научный сотрудник</option>
+                            <option value="enthusiast">Любитель науки</option>
+                            <option value="other">Другое</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="question">Ваш вопрос спикеру (необязательно)</label>
+                        <textarea id="question" class="form-control" rows="3" placeholder="Если у вас уже есть вопрос к Анне Соколовой, задайте его здесь..."></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>
+                            <input type="checkbox" id="consent" required> 
+                            Я соглашаюсь на обработку персональных данных и хочу получать информацию о вебинаре
+                        </label>
+                    </div>
+                    
+                    <button type="submit" class="btn">
+                        <i class="fas fa-paper-plane"></i> Зарегистрироваться
+                    </button>
+                </form>
+            </div>
+            
+            <div class="success-message" id="successMessage">
+                <i class="fas fa-check-circle"></i>
+                <h3>Регистрация успешно завершена!</h3>
+                <p>Спасибо за регистрацию на вебинар "Тайны темной материи". Ссылка для участия и напоминание будут отправлены на указанный email за сутки до мероприятия.</p>
+                <p>До встречи 1 мая в 19:00!</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-logo">
+                <img src="img/logo.png" 
+             alt="Логотип Галактик Лаб" 
+             class="custom-icon"> Галактик Лаб
+            </div>
+            <p class="footer-text">Научно-просветительская компания. Мы делаем науку понятной, а космос — ближе.</p>
+            <p class="copyright">© 2026 Галактик Лаб. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
